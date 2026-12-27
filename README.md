@@ -88,7 +88,7 @@ nav {
   font-weight: 700;
 }
 
-.logo span { color: var(--green); }
+.logo span { color: var(-green); }
 
 .nav-links {
   display: flex;
@@ -616,7 +616,7 @@ footer strong { color: var(--green); }
       <li><a href="#skills">SKILLS</a></li>
       <li><a href="#education">EDUCATION</a></li>
       <li><a href="#contact">CONTACT</a></li>
-    </ul>
+    <li><a href="#contact">cybersebadgecurity junior analyst</a></li></ul> 
 
     <a href="#contact" class="nav-cta">LET'S CONNECT ↗</a>
     <button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
