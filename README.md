@@ -1,5 +1,4 @@
 
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -69,12 +68,16 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  width: 94%;
+  max-width: 1400px;
+  margin: auto;
 }
 
 .logo {
   font-size: 25px;
   font-weight: 700;
   letter-spacing: -2px;
+  margin-right: auto;
 }
 
 .logo span {
@@ -637,6 +640,7 @@ footer {
 @media(max-width: 700px) {
   .nav-inner {
     height: 68px;
+    width: 90%;
   }
 
   .menu-btn {
@@ -771,7 +775,7 @@ footer {
 <body>
 
 <nav>
-  <div class="container nav-inner">
+  <div class="nav-inner">
     <a href="#home" class="logo">GS<span></span></a>
 
     <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
@@ -789,13 +793,10 @@ footer {
 
 <main>
 
-<!-- HERO -->
 <header class="hero" id="home">
   <div class="container hero-grid">
 
     <div class="hero-content reveal">
-      <div class="eyebrow">HELLO, I'M GHULAM SHABIR</div>
-
       <h1>GHULAM <span>SHABIR</span></h1>
 
       <p class="hero-role">Full Stack Developer Intern & IT Student</p>
@@ -828,7 +829,6 @@ footer {
   </div>
 </header>
 
-<!-- ABOUT -->
 <section id="about">
   <div class="container">
     <div class="section-top">01 / ABOUT ME</div>
@@ -855,36 +855,17 @@ footer {
       </div>
 
       <div class="about-details reveal">
-        <div class="detail">
-          <small>EDUCATION</small>
-          <p>BS Information Technology</p>
-        </div>
-        <div class="detail">
-          <small>YEAR</small>
-          <p>Third Year</p>
-        </div>
-        <div class="detail">
-          <small>UNIVERSITY</small>
-          <p>University of Sindh</p>
-        </div>
-        <div class="detail">
-          <small>INTERNSHIP</small>
-          <p>Technify Software House</p>
-        </div>
-        <div class="detail">
-          <small>TEACHING</small>
-          <p>1 Year Experience</p>
-        </div>
-        <div class="detail">
-          <small>CAREER GOAL</small>
-          <p>Cybersecurity</p>
-        </div>
+        <div class="detail"><small>EDUCATION</small><p>BS Information Technology</p></div>
+        <div class="detail"><small>YEAR</small><p>Third Year</p></div>
+        <div class="detail"><small>UNIVERSITY</small><p>University of Sindh</p></div>
+        <div class="detail"><small>INTERNSHIP</small><p>Technify Software House</p></div>
+        <div class="detail"><small>TEACHING</small><p>1 Year Experience</p></div>
+        <div class="detail"><small>CAREER GOAL</small><p>Cybersecurity</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
 <section id="experience">
   <div class="container">
     <div class="section-top">02 / EXPERIENCE</div>
@@ -894,7 +875,6 @@ footer {
     </div>
 
     <div class="experience-list">
-
       <div class="experience-card reveal">
         <div class="exp-number">01 / CURRENT INTERNSHIP</div>
         <div class="exp-content">
@@ -918,12 +898,10 @@ footer {
           </p>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
   <div class="container">
     <div class="section-top">03 / TECHNICAL TOOLKIT</div>
@@ -933,7 +911,6 @@ footer {
     </div>
 
     <div class="skills-grid">
-
       <div class="skill-card reveal">
         <div class="skill-number">01 / FRONTEND</div>
         <h3>Web Development</h3>
@@ -969,12 +946,10 @@ footer {
         <h3>Git & GitHub</h3>
         <p>Version control and collaborative development tools.</p>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- EDUCATION -->
 <section id="education">
   <div class="container">
     <div class="section-top">04 / EDUCATION & CERTIFICATION</div>
@@ -984,7 +959,6 @@ footer {
     </div>
 
     <div class="timeline">
-
       <div class="timeline-item reveal">
         <small>ACADEMIC JOURNEY</small>
         <h3>Third Year — BS Information Technology</h3>
@@ -1008,19 +982,15 @@ footer {
         <h3>Technify Software House Internship</h3>
         <p>Currently gaining practical experience in full stack web development.</p>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- FUTURE VISION -->
 <section>
   <div class="container">
     <div class="future-card reveal">
       <div class="section-top">05 / MY FUTURE VISION</div>
-
       <h2>BUILDING TODAY <br><span>SECURING TOMORROW</span></h2>
-
       <p>
         My long-term ambition is to become a cybersecurity professional.
         I want to combine my software development knowledge with
@@ -1030,13 +1000,11 @@ footer {
   </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="container">
     <div class="section-top">06 / CONTACT</div>
 
     <div class="contact-grid">
-
       <div class="reveal">
         <div class="section-heading">
           <h2>LET'S MAKE <span>IT HAPPEN</span></h2>
@@ -1050,23 +1018,10 @@ footer {
       </div>
 
       <div class="contact-links reveal">
-
-        <a class="contact-link" href="https://github.com/tahagahothi118-sketch" target="_blank" rel="noopener noreferrer">
-          GITHUB <span>↗</span>
-        </a>
-
-        <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
-          LINKEDIN <span>↗</span>
-        </a>
-
-        <a class="contact-link" href="mailto:tahagahothi118@gmail.com?subject=Portfolio%20Contact">
-          EMAIL ME <span>↗</span>
-        </a>
-
-        <a class="contact-link" href="https://wa.me/92346123308" target="_blank" rel="noopener noreferrer">
-          WHATSAPP <span>↗</span>
-        </a>
-
+        <a class="contact-link" href="https://github.com/tahagahothi118-sketch" target="_blank" rel="noopener noreferrer">GITHUB <span>↗</span></a>
+        <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LINKEDIN <span>↗</span></a>
+        <a class="contact-link" href="mailto:tahagahothi118@gmail.com?subject=Portfolio%20Contact">EMAIL ME <span>↗</span></a>
+        <a class="contact-link" href="https://wa.me/92346123308" target="_blank" rel="noopener noreferrer">WHATSAPP <span>↗</span></a>
       </div>
     </div>
   </div>
