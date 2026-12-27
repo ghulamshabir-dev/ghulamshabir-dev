@@ -393,11 +393,11 @@ section.content {
 
 .skill:hover {
   border-color: var(--green);
-  transform: translateY(-6px);
+  transform: translateY(-4px);
 }
 
 .skill small {
-  color: var(--green);
+  color: var(-green);
   font-family: 'DM Mono', monospace;
 }
 
